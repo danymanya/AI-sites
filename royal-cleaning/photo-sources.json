@@ -45,5 +45,35 @@
   "serviceIllustrations": [
     "service-clean-v16.webp",
     "service-film-v16.webp"
+  ],
+  "userSelected": [
+    {
+      "file": "polish-selected-v2.webp",
+      "source": "/var/folders/_4/s60qc6kx397cgcnhv5tmq7340000gn/T/codex-clipboard-0bb59358-b7c4-45b8-bdbe-f47e1fca7203.png"
+    },
+    {
+      "file": "work-selected-v2-0.webp",
+      "source": "/var/folders/_4/s60qc6kx397cgcnhv5tmq7340000gn/T/codex-clipboard-39315571-5f5a-40c6-8124-5ee61a0231ad.png"
+    },
+    {
+      "file": "work-selected-v2-1.webp",
+      "source": "/var/folders/_4/s60qc6kx397cgcnhv5tmq7340000gn/T/codex-clipboard-de1d01c7-816e-4630-b732-e2afeed7d103.png"
+    },
+    {
+      "file": "work-selected-v2-2.webp",
+      "source": "/var/folders/_4/s60qc6kx397cgcnhv5tmq7340000gn/T/codex-clipboard-0d69357c-2e8e-402c-b407-e17cffd50aac.png"
+    },
+    {
+      "file": "work-selected-v2-3.webp",
+      "source": "/var/folders/_4/s60qc6kx397cgcnhv5tmq7340000gn/T/codex-clipboard-3aaf5f55-2290-4d35-a682-e4fb41ecd8d8.png"
+    },
+    {
+      "file": "work-selected-v2-4.webp",
+      "source": "/var/folders/_4/s60qc6kx397cgcnhv5tmq7340000gn/T/codex-clipboard-fad1cb5f-f2b5-4967-ac16-478175e97dd1.png"
+    },
+    {
+      "file": "work-selected-v2-5.webp",
+      "source": "/var/folders/_4/s60qc6kx397cgcnhv5tmq7340000gn/T/codex-clipboard-d32c430e-8db3-47da-87ee-47b0f74e0ea7.png"
+    }
   ]
 }
