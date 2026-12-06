@@ -1,2 +1,4 @@
-# AI-sites
-Демонстрационные сайты для клиентов
+# AI sites
+Демонстрационные сайты для клиентов.
+
+- [Genacvel](https://danymanya.github.io/AI-sites/genacvel/)
