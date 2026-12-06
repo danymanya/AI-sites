@@ -1,0 +1,49 @@
+{
+  "source": "https://yandex.ru/maps/org/royal_klining/186163273815/",
+  "photos": [
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10095165/2a000001925640689a88d3b8236ddcb4b149/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    },
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10373230/2a00000192564f642b8ab9e45e758c3ff177/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    },
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/12800836/2a0000018f51983235aa416370d21b6249db/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    },
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/9833880/2a0000019256406bf571998f69b90ec621f8/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    },
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15270672/2a00000197ded017f675364d9cc96e3b065f/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    },
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10766931/2a0000019178c0b0ff61fc3b19af9e010b38/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    },
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16771051/2a0000019a1a10096273d68f1f36981afb22/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    },
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13203115/2a0000018f51900f09e9928be44fc6392b68/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    },
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13474366/2a00000192564f63f59a9ffeb16a10c47726/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    },
+    {
+      "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16483787/2a00000198bddfd7aa02b9c226fa9a5103e8/%s",
+      "alt": "Детейлинг Роял клининг, Королёв, фото"
+    }
+  ],
+  "serviceIllustrations": [
+    "service-clean-v16.webp",
+    "service-film-v16.webp"
+  ]
+}
